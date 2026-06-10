@@ -1,1 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoBloom Flower Vase</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f5fff5;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(to right,#2e8b57,#4caf50);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+header p{
+    font-size:1.2rem;
+    max-width:700px;
+    margin:auto;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 25px;
+    background:white;
+    color:#2e8b57;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+section{
+    padding:60px 10%;
+}
+
+.section-title{
+    text-align:center;
+    color:#2e8b57;
+    margin-bottom:40px;
+    font-size:2rem;
+}
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.card h3{
+    color:#2e8b57;
+    margin-bottom:10px;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.product{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.product img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.product-content{
+    padding:20px;
+}
+
+.product-content h3{
+    color:#2e8b57;
+    margin-bottom:10px;
+}
+
+.usage{
+    background:#e8f5e9;
+    text-align:center;
+}
+
+.usage ul{
+    list-style:none;
+    margin-top:20px;
+}
+
+.usage li{
+    margin:12px 0;
+    font-size:1.1rem;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact form{
+    max-width:500px;
+    margin:auto;
+}
+
+.contact input,
+.contact textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.contact button{
+    background:#2e8b57;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+footer{
+    background:#2e8b57;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌿 EcoBloom Flower Vase</h1>
+    <p>
+        Beautiful, eco-friendly flower vases crafted with sustainability in mind.
+        Perfect for homes, offices, cafes, hotels, and every space that deserves a touch of nature.
+    </p>
+    <a href="#products" class="btn">Explore Collection</a>
+</header>
+
+<section>
+    <h2 class="section-title">Why Choose Our Flower Vases?</h2>
+
+    <div class="features">
+        <div class="card">
+            <h3>🌱 Eco-Friendly</h3>
+            <p>Made from sustainable and environmentally responsible materials.</p>
+        </div>
+
+        <div class="card">
+            <h3>🏡 Home Decoration</h3>
+            <p>Add natural beauty and elegance to your living spaces.</p>
+        </div>
+
+        <div class="card">
+            <h3>🏢 Office Friendly</h3>
+            <p>Create a refreshing and productive workspace atmosphere.</p>
+        </div>
+
+        <div class="card">
+            <h3>♻ Reusable</h3>
+            <p>Durable design for long-lasting use and reduced waste.</p>
+        </div>
+    </div>
+</section>
+
+<section id="products">
+    <h2 class="section-title">Our Popular Flower Vases</h2>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1512428813834-c702c7702b78?w=800" alt="Flower Vase">
+            <div class="product-content">
+                <h3>Natural Bamboo Vase</h3>
+                <p>Elegant bamboo-crafted vase ideal for modern and eco-conscious interiors.</p>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?w=800" alt="Flower Vase">
+            <div class="product-content">
+                <h3>Green Ceramic Vase</h3>
+                <p>Stylish green ceramic vase designed to complement natural greenery.</p>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=800" alt="Flower Vase">
+            <div class="product-content">
+                <h3>Recycled Glass Vase</h3>
+                <p>Crafted from recycled glass for a sustainable and beautiful appearance.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="usage">
+    <h2 class="section-title">Perfect For Every Space</h2>
+
+    <ul>
+        <li>🏠 Living Rooms</li>
+        <li>🛏 Bedrooms</li>
+        <li>🏢 Offices</li>
+        <li>☕ Cafes & Restaurants</li>
+        <li>🏨 Hotels</li>
+        <li>🎉 Events & Decorations</li>
+    </ul>
+</section>
+
+<section class="contact">
+    <h2 class="section-title">Get In Touch</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 EcoBloom Flower Vase | Bringing Nature Into Every Space 🌿</p>
+</footer>
+
+</body>
+</html>
 
